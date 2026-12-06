@@ -149,7 +149,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: "Gemini", url: "https://gemini.google.com/", description: "Google\u2019s AI assistant across apps and the web." },
 			{ name: "Perplexity", url: "https://www.perplexity.ai/", description: "An AI answer engine with cited sources." },
 			{ name: "NotebookLM", url: "https://notebooklm.google/", description: "An AI research notebook grounded in your own sources." },
-			{ name: "Open WebUI", url: "https://openwebui.com/", description: "A self-hosted, extensible chat UI for local and remote models." }
+			{ name: "Open WebUI", url: "https://openwebui.com/", description: "A self-hosted, extensible chat UI for local and remote models." },
+			{ name: "GetYouTubeTranscript", url: "https://getyoutubetranscript.com/", description: "Gets the transcript of a YouTube video with timestamps, plus AI summaries and chat about it." }
 		]
 	},
 	{

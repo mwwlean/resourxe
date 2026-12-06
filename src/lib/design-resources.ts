@@ -6474,11 +6474,6 @@ export const designCategories: ResourceCategory[] = [
 				"description": "Free, open-source collection of browser utilities for developers and IT professionals, with optional self-hosting."
 			},
 			{
-				"name": "BestJSON",
-				"url": "https://bestjson.com/",
-				"description": "Free browser tools to format, validate, repair, compare and convert JSON locally, with no account required."
-			},
-			{
 				"name": "Urban Mixo",
 				"url": "https://www.urbanmixo.online/",
 				"description": "100+ free, client-side developer utilities: JSON formatter, RFC 9562 UUIDv7 generator, SHA-256/512 hashes, Base64 converter, color tools, and text utilities."
