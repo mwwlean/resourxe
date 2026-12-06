@@ -366,6 +366,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Umami](https://umami.is/) | Simple, open-source, privacy-focused web analytics. |
 | [Grafana](https://grafana.com/) | Dashboards and observability for metrics, logs, and traces. |
 | [Better Stack](https://betterstack.com/) | Uptime monitoring, incident management, and log management. |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted website uptime, TLS certificate and domain expiry monitoring with public status pages. |
 | [PageSpeed Insights](https://pagespeed.web.dev/) | Analyze page performance and Core Web Vitals. |
 
 <div align="right">
@@ -397,6 +398,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [regex101](https://regex101.com/) | Build, test, and debug regular expressions with explanations. |
 | [crontab.guru](https://crontab.guru/) | A quick editor for cron schedule expressions. |
 | [JSON Crack](https://jsoncrack.com/) | Visualize JSON and other data formats as interactive graphs. |
+| [BestJSON](https://bestjson.com/) | Format, validate, repair, and compare JSON locally in the browser. |
 | [Transform](https://transform.tools/) | Convert between JSON, TypeScript, GraphQL, and more. |
 | [IT Tools](https://it-tools.tech/) | A collection of handy online tools for developers. |
 | [Squoosh](https://squoosh.app/) | Compress and compare images right in the browser. |
@@ -596,6 +598,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Perplexity](https://www.perplexity.ai/) | An AI answer engine with cited sources. |
 | [NotebookLM](https://notebooklm.google/) | An AI research notebook grounded in your own sources. |
 | [Open WebUI](https://openwebui.com/) | A self-hosted, extensible chat UI for local and remote models. |
+| [GetYouTubeTranscript](https://getyoutubetranscript.com/) | Fetches YouTube video transcripts with timestamps, plus AI summaries and chat. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>

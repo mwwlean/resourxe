@@ -318,6 +318,7 @@ export const categories: ResourceCategory[] = [
 			{ name: "Umami", url: "https://umami.is/", description: "Simple, open-source, privacy-focused web analytics." },
 			{ name: "Grafana", url: "https://grafana.com/", description: "Dashboards and observability for metrics, logs, and traces." },
 			{ name: "Better Stack", url: "https://betterstack.com/", description: "Uptime monitoring, incident management, and log management." },
+			{ name: "SiteWatcher", url: "https://github.com/NikKurkov/sitewatcher", description: "Self-hosted website uptime, TLS certificate and domain expiry monitoring with public status pages." },
 			{ name: "PageSpeed Insights", url: "https://pagespeed.web.dev/", description: "Analyze page performance and Core Web Vitals." }
 		]
 	},
@@ -347,6 +348,7 @@ export const categories: ResourceCategory[] = [
 			{ name: "regex101", url: "https://regex101.com/", description: "Build, test, and debug regular expressions with explanations." },
 			{ name: "crontab.guru", url: "https://crontab.guru/", description: "A quick editor for cron schedule expressions." },
 			{ name: "JSON Crack", url: "https://jsoncrack.com/", description: "Visualize JSON and other data formats as interactive graphs." },
+			{ name: "BestJSON", url: "https://bestjson.com/", description: "Format, validate, repair, and compare JSON locally in the browser." },
 			{ name: "Transform", url: "https://transform.tools/", description: "Convert between JSON, TypeScript, GraphQL, and more." },
 			{ name: "IT Tools", url: "https://it-tools.tech/", description: "A collection of handy online tools for developers." },
 			{ name: "Squoosh", url: "https://squoosh.app/", description: "Compress and compare images right in the browser." },
