@@ -366,6 +366,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Umami](https://umami.is/) | Simple, open-source, privacy-focused web analytics. |
 | [Grafana](https://grafana.com/) | Dashboards and observability for metrics, logs, and traces. |
 | [Better Stack](https://betterstack.com/) | Uptime monitoring, incident management, and log management. |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted website uptime, TLS certificate and domain expiry monitoring with public status pages. |
 | [PageSpeed Insights](https://pagespeed.web.dev/) | Analyze page performance and Core Web Vitals. |
 
 <div align="right">
