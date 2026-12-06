@@ -399,6 +399,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [crontab.guru](https://crontab.guru/) | A quick editor for cron schedule expressions. |
 | [JSON Crack](https://jsoncrack.com/) | Visualize JSON and other data formats as interactive graphs. |
 | [BestJSON](https://bestjson.com/) | Format, validate, repair and compare JSON locally in the browser (proprietary hosted service). |
+| [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Inspect saved AI API error responses for authentication, quota, rate-limit and stream failures locally in the browser (free proprietary hosted tool). |
 | [Transform](https://transform.tools/) | Convert between JSON, TypeScript, GraphQL, and more. |
 | [IT Tools](https://it-tools.tech/) | A collection of handy online tools for developers. |
 | [Squoosh](https://squoosh.app/) | Compress and compare images right in the browser. |
