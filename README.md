@@ -500,6 +500,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [LangSmith](https://www.langchain.com/langsmith) | Tracing, evaluation, and monitoring for LLM applications and agents. |
 | [Langfuse](https://langfuse.com/) | An open-source observability platform for LLM applications. |
 | [Promptfoo](https://www.promptfoo.dev/) | An open-source tool for testing, evaluating, and red-teaming LLM prompts. |
+| [AutoCat](https://autocatsol.com/) | Free Solana token scanner and MCP server for AI agents: RugCheck score with risk flags, mint and freeze authority, LP lock, top holder, and 50 decoded Solana errors. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
