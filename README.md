@@ -499,6 +499,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Smithery](https://smithery.ai/) | A registry for discovering and installing MCP servers. |
 | [LangSmith](https://www.langchain.com/langsmith) | Tracing, evaluation, and monitoring for LLM applications and agents. |
 | [Langfuse](https://langfuse.com/) | An open-source observability platform for LLM applications. |
+| [Agnost AI](https://agnost.ai/) | A hosted evals platform that checks production agent conversations and traces against plain-English rules and runs the evals as a CI check, with a free tier. |
 | [Promptfoo](https://www.promptfoo.dev/) | An open-source tool for testing, evaluating, and red-teaming LLM prompts. |
 
 <div align="right">
