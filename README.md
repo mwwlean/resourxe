@@ -501,6 +501,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [LangSmith](https://www.langchain.com/langsmith) | Tracing, evaluation, and monitoring for LLM applications and agents. |
 | [Langfuse](https://langfuse.com/) | An open-source observability platform for LLM applications. |
 | [Promptfoo](https://www.promptfoo.dev/) | An open-source tool for testing, evaluating, and red-teaming LLM prompts. |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST API, 5 `SKILL.md` skills, and 15-language CC-BY-4.0 medical reference directory. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
