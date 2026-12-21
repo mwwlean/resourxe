@@ -464,6 +464,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Bolt.new](https://bolt.new/) | Prompt, run, edit, and deploy full-stack web apps in the browser. |
 | [v0](https://v0.app/) | Vercel’s AI app builder for generating UI and full-stack apps. |
 | [Lovable](https://lovable.dev/) | Build web apps by chatting with AI. |
+| [A7s Builder](https://github.com/A7s-AI/a7s-builder) | An MIT-licensed open-source, agent-native AI product builder and SaaS starter on Cloudflare Workers, D1, and R2 (TanStack Start, official `cf` CLI, `DESIGN.md` themes, and a Streamable HTTP Admin MCP). |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
