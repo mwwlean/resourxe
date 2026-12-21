@@ -680,6 +680,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Synthesia](https://www.synthesia.io/) | Create training and explainer videos with AI avatars. |
 | [VEED](https://www.veed.io/) | An online video editor with AI subtitles, cleanup, and avatars. |
 | [Kapwing](https://www.kapwing.com/) | A collaborative online video editor with AI tools. |
+| [Vidmoat](https://vidmoat.com/) | A browser video editor with an AI agent that edits your footage on a real timeline: captions, colour, music, voiceover and AI shots, with a free plan. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
