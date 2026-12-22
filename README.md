@@ -405,6 +405,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Squoosh](https://squoosh.app/) | Compress and compare images right in the browser. |
 | [SVGOMG](https://jakearchibald.github.io/svgomg/) | A GUI for SVGO to optimize SVG files. |
 | [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) | Validate HTML5 WebVTT (.vtt) and SubRip (.srt) subtitle files for CPS/CPL readability and 9:16 safe-zone overlap locally in the browser (free proprietary hosted tool). |
+| [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) | Compare frame times with and without lightning and inspect the WGSL for each rendering pass. The demo contains flashes. |
 | [Carbon](https://carbon.now.sh/) | Create beautiful images of your source code. |
 | [ngrok](https://ngrok.com/) | Expose a local server to the internet with a secure tunnel. |
 
