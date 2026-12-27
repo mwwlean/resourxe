@@ -69,6 +69,7 @@ GitHub loads [`.github/pull_request_template.md`](.github/pull_request_template.
 
 ## What we may decline
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 - Paid-only, closed-source services with no free tier.
 - Duplicate or near-duplicate entries.
 - Unmaintained, abandoned, or broken projects.
