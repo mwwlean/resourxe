@@ -153,6 +153,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Framer](https://www.framer.com/) | Design and publish interactive websites without writing code. |
 | [Excalidraw](https://excalidraw.com/) | A virtual whiteboard for hand-drawn style diagrams and wireframes. |
 | [Whimsical](https://whimsical.com/) | Flowcharts, wireframes, and mind maps in one fast workspace. |
+| [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) | A free native desktop interface design tool that opens and saves .fig files and includes an MCP server for coding agents (source-available, PolyForm Shield 1.0.0). |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
