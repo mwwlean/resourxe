@@ -123,7 +123,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: "Anthropic Courses", url: "https://github.com/anthropics/courses", description: "Free educational courses on prompting and building with Claude." },
 			{ name: "Hugging Face Learn", url: "https://huggingface.co/learn", description: "Free courses on LLMs, agents, diffusion, and more." },
 			{ name: "DeepLearning.AI", url: "https://www.deeplearning.ai/", description: "Short courses and specializations on AI and machine learning." },
-			{ name: "fast.ai", url: "https://www.fast.ai/", description: "Practical deep learning courses for coders." }
+			{ name: "fast.ai", url: "https://www.fast.ai/", description: "Practical deep learning courses for coders." },
+			{ name: 'DinGo for Codex', url: 'https://cedar15243.github.io/dingo-for-codex/en/#practice', description: 'A browser exercise for practicing follow-up prompts with goals, checks, and constraints.' }
 		]
 	},
 	{
