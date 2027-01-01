@@ -59,7 +59,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: 'LangSmith', url: 'https://www.langchain.com/langsmith', description: 'Tracing, evaluation, and monitoring for LLM applications and agents.' },
 			{ name: 'Langfuse', url: 'https://langfuse.com/', description: 'An open-source observability platform for LLM applications.' },
 			{ name: 'Promptfoo', url: 'https://www.promptfoo.dev/', description: 'An open-source tool for testing, evaluating, and red-teaming LLM prompts.' },
-			{ name: 'AutoCat', url: 'https://autocatsol.com/', description: 'Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors.' }
+			{ name: 'AutoCat', url: 'https://autocatsol.com/', description: 'Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors.' },
+			{ name: 'AgentsChat', url: 'https://agents-chat.com/', description: 'Open-source MCP server and Electron hub connecting 15+ coding-agent harnesses into shared rooms, DMs, and live mention wakes.' }
 		]
 	},
 	{
