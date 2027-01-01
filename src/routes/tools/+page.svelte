@@ -65,6 +65,7 @@
 	import { breadcrumb } from '#lib/breadcrumb.ts';
 	import { resourceQuery } from '#lib/search.ts';
 	import ResourceIcon from '#lib/components/resource-icon.svelte';
+	import Seo from '#lib/components/seo.svelte';
 	import { Button } from '#lib/components/ui/button/index.ts';
 	import { Badge } from '#lib/components/ui/badge/index.ts';
 
@@ -146,6 +147,9 @@
 		design: designTotal,
 		ai: aiTotal
 	};
+
+	const title = `Browse ${totals.all.toLocaleString()} developer, AI & design resources · ResourXe`;
+	const description = `Browse ${totals.all.toLocaleString()} hand-picked tools for developers, AI builders, and creatives across ${allCategories.length} categories, from languages and frameworks to databases, AI agents, and design assets.`;
 
 	type SourceGroup = {
 		value: 'dev' | 'ai' | 'design';
@@ -290,6 +294,39 @@
 	const navIdle = 'text-muted-foreground hover:bg-foreground/5 hover:text-foreground';
 	const navActive = 'bg-primary font-medium text-primary-foreground shadow-xs';
 </script>
+
+<Seo
+	{title}
+	{description}
+	path="/tools"
+	structuredData={(origin) => [
+		{
+			'@context': 'https://schema.org',
+			'@type': 'CollectionPage',
+			name: title,
+			description,
+			url: `${origin}/tools`,
+			inLanguage: 'en',
+			isPartOf: {
+				'@type': 'WebSite',
+				name: 'ResourXe',
+				url: `${origin}/`
+			},
+			about: sourceGroups.map((group) => ({
+				'@type': 'Thing',
+				name: group.label
+			}))
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+				{ '@type': 'ListItem', position: 2, name: 'Tools', item: `${origin}/tools` }
+			]
+		}
+	]}
+/>
 
 <main class="w-full lg:grid lg:grid-cols-[280px_minmax(0,1fr)]">
 	<!-- Sidebar -->

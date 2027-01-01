@@ -2,12 +2,14 @@
 	import { onMount } from 'svelte';
 	import { ArrowUpRight, Box, Moon, Star, Sun } from 'lucide-svelte';
 	import { Button } from '#lib/components/ui/button/index.ts';
+	import Seo from '#lib/components/seo.svelte';
 	import { totalResources as devTotal } from '#lib/resources.ts';
 	import { designTotal } from '#lib/design-resources.ts';
 	import { aiTotal } from '#lib/ai-resources.ts';
 	import { categories as devCategories } from '#lib/resources.ts';
 	import { designCategories } from '#lib/design-resources.ts';
 	import { aiCategories } from '#lib/ai-resources.ts';
+	import ResourceIcon from '#lib/components/resource-icon.svelte';
 
 	const totals = {
 		all: devTotal + designTotal + aiTotal,
@@ -17,6 +19,9 @@
 	};
 
 	const totalCategories = devCategories.length + designCategories.length + aiCategories.length;
+
+	const title = `ResourXe · ${totals.all.toLocaleString()} curated developer & AI tools`;
+	const description = `ResourXe is a curated directory of ${totals.all.toLocaleString()} hand-picked developer tools, AI agents, and design resources across ${totalCategories} categories. Find libraries, frameworks, and creative assets fast.`;
 
 	const repoUrl = 'https://github.com/mwwlean/resourxes-repo';
 
@@ -97,8 +102,6 @@
 
 	const avatar = (seed: string) =>
 		`https://api.dicebear.com/9.x/notionists/svg?seed=${seed}&backgroundColor=fde68a,fecaca,bfdbfe`;
-
-	const logo = (domain: string) => `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
 
 	/* Sparkles over the headline (after Magic UI's Sparkles Text). Each star twinkles once,
 	   then jumps to a new random spot on the next animation cycle. */
@@ -198,7 +201,6 @@
 </script>
 
 <svelte:head>
-	<title>ResourXe · Curated developer tools</title>
 	<noscript>
 		<style>
 			.hero-word,
@@ -211,9 +213,43 @@
 	</noscript>
 </svelte:head>
 
+<Seo
+	{title}
+	{description}
+	path="/"
+	structuredData={(origin) => [
+		{
+			'@context': 'https://schema.org',
+			'@type': 'WebSite',
+			name: 'ResourXe',
+			alternateName: 'ResourXe resource hub',
+			url: `${origin}/`,
+			description,
+			inLanguage: 'en',
+			publisher: {
+				'@type': 'Organization',
+				name: 'ResourXe',
+				url: `${origin}/`,
+				logo: `${origin}/favicon.svg`
+			}
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'ItemList',
+			name: 'ResourXe categories',
+			numberOfItems: totalCategories,
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: 'Developers', url: `${origin}/tools` },
+				{ '@type': 'ListItem', position: 2, name: 'AI Agents', url: `${origin}/tools` },
+				{ '@type': 'ListItem', position: 3, name: 'Creatives', url: `${origin}/tools` }
+			]
+		}
+	]}
+/>
+
 <div class="landing min-h-dvh overflow-hidden bg-brand-deep text-white">
 	<div class="mx-auto flex min-h-dvh w-full max-w-[1440px] flex-col px-4 sm:px-6">
-		<header class="flex items-center justify-between py-5">
+		<header class="site-header flex items-center justify-between py-5">
 			<a href="/" class="flex items-center gap-2.5">
 				<span
 					class="flex size-9 items-center justify-center rounded-xl bg-[#dc2626] text-white"
@@ -371,11 +407,12 @@
 											<div
 												class="flex items-center gap-3 rounded-2xl bg-white/10 p-3 shadow-lg shadow-black/10 ring-1 ring-white/20 backdrop-blur-md"
 											>
-												<span
-													class="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white"
-												>
-													<img src={logo(tool.domain)} alt="" class="size-6 object-contain" />
-												</span>
+												<ResourceIcon
+													url={`https://${tool.domain}`}
+													name={tool.name}
+													class="size-10 rounded-xl border-0 bg-white"
+													imageClass="size-6 object-contain"
+												/>
 												<span class="min-w-0 leading-tight">
 													<span class="block truncate text-sm font-semibold">{tool.name}</span>
 													<span class="block truncate text-xs text-white/60">{tool.tag}</span>
@@ -391,7 +428,7 @@
 			</div>
 		</main>
 
-		<footer class="border-t border-white/15">
+		<footer class="site-footer border-t border-white/15">
 			<div
 				class="py-5 text-sm text-white/50"
 			>
@@ -471,6 +508,44 @@
 
 	.is-ready .hero-fade-late {
 		transition-delay: calc(var(--after) + 100ms);
+	}
+
+	/* Navbar and footer join the hero reveal, using the same spring and fade. */
+	.site-header {
+		animation: site-header-in 900ms var(--spring) both;
+	}
+
+	.site-footer {
+		animation: site-footer-in 900ms var(--spring) 320ms both;
+	}
+
+	@keyframes site-header-in {
+		from {
+			opacity: 0;
+			transform: translateY(-12px);
+		}
+		to {
+			opacity: 1;
+			transform: none;
+		}
+	}
+
+	@keyframes site-footer-in {
+		from {
+			opacity: 0;
+			transform: translateY(12px);
+		}
+		to {
+			opacity: 1;
+			transform: none;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.site-header,
+		.site-footer {
+			animation: none;
+		}
 	}
 
 	/* Headline sparkles: hidden until the lines have risen in. */

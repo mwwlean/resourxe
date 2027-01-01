@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { Box, ChevronRight, Moon, Search, Settings, Sun, X } from 'lucide-svelte';
+	import { Box, ChevronRight, Moon, Search, Sun, X } from 'lucide-svelte';
 	import { breadcrumb } from '#lib/breadcrumb.ts';
 	import { resourceQuery } from '#lib/search.ts';
 	import { Button } from '#lib/components/ui/button/index.ts';
@@ -39,17 +39,12 @@
 	}
 
 	const fallback = $derived(
-		page.url.pathname.startsWith('/tools/settings')
+		page.url.pathname.startsWith('/tools/credits')
 			? [
 					{ label: 'Tools', href: '/tools' },
-					{ label: 'Settings' }
+					{ label: 'Credits & sources' }
 				]
-			: page.url.pathname.startsWith('/tools/credits')
-				? [
-						{ label: 'Tools', href: '/tools' },
-						{ label: 'Credits & sources' }
-					]
-				: [
+			: [
 					{ label: 'Tools', href: '/tools' },
 					{ label: 'Resources' }
 				]
@@ -131,14 +126,6 @@
 						{/if}
 					</div>
 				{/if}
-				<Button
-					href="/tools/settings"
-					variant="ghost"
-					class="hidden rounded-full text-muted-foreground hover:bg-muted hover:text-foreground sm:inline-flex"
-				>
-					<Settings class="size-4" />
-					Settings
-				</Button>
 				<Button
 					variant="ghost"
 					size="icon-lg"

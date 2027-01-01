@@ -1,9 +1,13 @@
 <script lang="ts">
 	import { ArrowUpRight, GitFork, Globe, Palette, Users } from 'lucide-svelte';
+	import Seo from '#lib/components/seo.svelte';
 	import { breadcrumb } from '#lib/breadcrumb.ts';
 	import { categories as devCategories, totalResources as devTotal } from '#lib/resources.ts';
 	import { designCategories, designTotal } from '#lib/design-resources.ts';
 	import { aiCategories, aiTotal } from '#lib/ai-resources.ts';
+
+	const title = 'Credits & sources · ResourXe';
+	const description = `The open-source lists, contributors, icons, images, and tooling behind ResourXe's ${(devTotal + designTotal + aiTotal).toLocaleString()} curated resources.`;
 
 	// Set in an effect (browser only): the store is module-level, so setting it during SSR
 	// would leak this page's crumbs into other requests.
@@ -69,9 +73,40 @@
 	];
 </script>
 
-<svelte:head>
-	<title>Credits & sources · ResourXe</title>
-</svelte:head>
+<Seo
+	{title}
+	{description}
+	path="/tools/credits"
+	structuredData={(origin) => [
+		{
+			'@context': 'https://schema.org',
+			'@type': 'WebPage',
+			name: title,
+			description,
+			url: `${origin}/tools/credits`,
+			inLanguage: 'en',
+			isPartOf: {
+				'@type': 'WebSite',
+				name: 'ResourXe',
+				url: `${origin}/`
+			}
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: 'Home', item: `${origin}/` },
+				{ '@type': 'ListItem', position: 2, name: 'Tools', item: `${origin}/tools` },
+				{
+					'@type': 'ListItem',
+					position: 3,
+					name: 'Credits & sources',
+					item: `${origin}/tools/credits`
+				}
+			]
+		}
+	]}
+/>
 
 <main class="mx-auto w-full max-w-4xl p-4 sm:p-6 lg:p-8">
 	<div class="bg-brand-deep relative overflow-hidden rounded-2xl p-6 text-white sm:p-10">
