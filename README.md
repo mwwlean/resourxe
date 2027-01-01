@@ -265,6 +265,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Obsidian](https://obsidian.md/) | A private, local-first knowledge base built on Markdown files. |
 | [Raycast](https://www.raycast.com/) | An extensible launcher for macOS with snippets, scripts, and AI. |
 | [n8n](https://n8n.io/) | A fair-code workflow automation tool you can self-host. |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
