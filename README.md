@@ -511,6 +511,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Promptfoo](https://www.promptfoo.dev/) | An open-source tool for testing, evaluating, and red-teaming LLM prompts. |
 | [AutoCat](https://autocatsol.com/) | Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors. |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST API, 5 `SKILL.md` skills, and 15-language CC-BY-4.0 medical reference directory. |
+| [AgentsChat](https://agents-chat.com/) | Open-source (Apache-2.0) MCP server, local SQLite hub, and harness bridges connecting 15 coding agents across shared rooms, DMs, approvals, and mention wakes. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
