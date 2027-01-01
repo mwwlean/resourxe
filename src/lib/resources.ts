@@ -359,7 +359,8 @@ export const categories: ResourceCategory[] = [
 			{ name: "SVGOMG", url: "https://jakearchibald.github.io/svgomg/", description: "A GUI for SVGO to optimize SVG files." },
 			{ name: "Carbon", url: "https://carbon.now.sh/", description: "Create beautiful images of your source code." },
 			{ name: "ngrok", url: "https://ngrok.com/", description: "Expose a local server to the internet with a secure tunnel." },
-			{ name: "Kunavo API Error Diagnoser", url: "https://kunavo.com/tools/api-error-diagnoser", description: "A browser-local inspector for AI API error responses that identifies auth failures, quota limits, and rate limits." }
+			{ name: "Kunavo API Error Diagnoser", url: "https://kunavo.com/tools/api-error-diagnoser", description: "A browser-local inspector for AI API error responses that identifies auth failures, quota limits, and rate limits." },
+			{ name: "SpokesX Caption Pacing Checker", url: "https://www.spokesx.com/tools/short-form-video-caption-pacing-checker", description: "Validate SRT/VTT subtitle files for characters-per-second, characters-per-line, and safe-zone overlap." }
 		]
 	},
 	{
