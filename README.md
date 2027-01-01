@@ -503,6 +503,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Langfuse](https://langfuse.com/) | An open-source observability platform for LLM applications. |
 | [Agnost AI](https://agnost.ai/) | A hosted evals platform that checks production agent conversations and traces against plain-English rules and runs the evals as a CI check, with a free tier. |
 | [Promptfoo](https://www.promptfoo.dev/) | An open-source tool for testing, evaluating, and red-teaming LLM prompts. |
+| [AutoCat](https://autocatsol.com/) | Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors. |
 | [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), OpenAPI 3.1 REST API, 5 `SKILL.md` skills, and 15-language CC-BY-4.0 medical reference directory. |
 
 <div align="right">
