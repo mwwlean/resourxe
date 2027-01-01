@@ -116,7 +116,9 @@ export const categories: ResourceCategory[] = [
 			{ name: "Penpot", url: "https://penpot.app/", description: "An open-source design and prototyping platform for teams." },
 			{ name: "Framer", url: "https://www.framer.com/", description: "Design and publish interactive websites without writing code." },
 			{ name: "Excalidraw", url: "https://excalidraw.com/", description: "A virtual whiteboard for hand-drawn style diagrams and wireframes." },
-			{ name: "Whimsical", url: "https://whimsical.com/", description: "Flowcharts, wireframes, and mind maps in one fast workspace." }
+			{ name: "Whimsical", url: "https://whimsical.com/", description: "Flowcharts, wireframes, and mind maps in one fast workspace." },
+			{ name: 'Refto Explore', url: 'https://refto.one/explore', description: 'A curated gallery of real websites browsable by section, style, and category.' },
+			{ name: 'DESIGN:OS Studio', url: 'https://github.com/jangtrinh/design-os-studio', description: 'A free native desktop interface design tool that opens and saves .fig files with an MCP server for coding agents.' }
 		]
 	},
 	{
