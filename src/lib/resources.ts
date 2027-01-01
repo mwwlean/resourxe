@@ -135,7 +135,8 @@ export const categories: ResourceCategory[] = [
 			{ name: "Playwright", url: "https://playwright.dev/", description: "Reliable end-to-end testing across Chromium, Firefox, and WebKit." },
 			{ name: "Testing Library", url: "https://testing-library.com/", description: "Simple utilities that encourage testing UI the way users use it." },
 			{ name: "Storybook", url: "https://storybook.js.org/", description: "A workshop for building, documenting, and testing UI components in isolation." },
-			{ name: "k6", url: "https://k6.io/", description: "An open-source load testing tool for APIs and websites." }
+			{ name: "k6", url: "https://k6.io/", description: "An open-source load testing tool for APIs and websites." },
+			{ name: 'Prism', url: 'https://github.com/ThamaraiselvanS2005/prism', description: 'Test translated labels for clipping at larger text sizes and compare JSON files for missing placeholders.' }
 		]
 	},
 	{
