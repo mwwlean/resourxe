@@ -571,6 +571,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Hugging Face Learn](https://huggingface.co/learn) | Free courses on LLMs, agents, diffusion, and more. |
 | [DeepLearning.AI](https://www.deeplearning.ai/) | Short courses and specializations on AI and machine learning. |
 | [fast.ai](https://www.fast.ai/) | Practical deep learning courses for coders. |
+| [DinGo for Codex](https://cedar15243.github.io/dingo-for-codex/en/#practice) | Free browser exercise for drafting coding prompts with a goal, a check and a constraint. No open-source license declared. |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
