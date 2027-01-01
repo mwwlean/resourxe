@@ -170,6 +170,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Chai](https://www.chaijs.com/) | An assertion library for Node.js and browsers. |
 | [Vitest](https://vitest.dev/) | A blazing-fast unit test framework powered by Vite. |
 | [Playwright](https://playwright.dev/) | Reliable end-to-end testing across Chromium, Firefox, and WebKit. |
+| [Prism](https://github.com/ThamaraiselvanS2005/prism) | Test translated labels for clipping at larger text sizes and compare JSON files for missing placeholders locally. |
 | [Testing Library](https://testing-library.com/) | Simple utilities that encourage testing UI the way users use it. |
 | [Storybook](https://storybook.js.org/) | A workshop for building, documenting, and testing UI components in isolation. |
 | [k6](https://k6.io/) | An open-source load testing tool for APIs and websites. |
