@@ -387,7 +387,8 @@ export const categories: ResourceCategory[] = [
 			{ name: "DummyJSON", url: "https://dummyjson.com/", description: "A fake REST API with products, users, posts, and auth for prototyping." },
 			{ name: "Mockaroo", url: "https://www.mockaroo.com/", description: "Generate realistic test data in CSV, JSON, SQL, and Excel formats." },
 			{ name: "Mock Service Worker", url: "https://mswjs.io/", description: "API mocking library that intercepts requests at the network level." },
-			{ name: "Placehold", url: "https://placehold.co/", description: "Fast, free placeholder images with custom sizes, colors, and text." }
+			{ name: "Placehold", url: "https://placehold.co/", description: "Fast, free placeholder images with custom sizes, colors, and text." },
+			{ name: 'Codigo ao Ponto', url: 'https://codigoaoponto.com/en/tools/brazilian-person-generator', description: 'Generates fictitious Brazilian people with name, CPF, and address for testing sign-up forms.' }
 		]
 	}
 ];
