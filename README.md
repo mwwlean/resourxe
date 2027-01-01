@@ -441,6 +441,7 @@ A curated list of developer tools to help you code, design, and build faster.
 | [Mockaroo](https://www.mockaroo.com/) | Generate realistic test data in CSV, JSON, SQL, and Excel formats. |
 | [Mock Service Worker](https://mswjs.io/) | API mocking library that intercepts requests at the network level. |
 | [Placehold](https://placehold.co/) | Fast, free placeholder images with custom sizes, colors, and text. |
+| [Código ao Ponto](https://codigoaoponto.com/en/tools/brazilian-person-generator) | Generate fictitious Brazilian people with CPF, date of birth and address as test data (free proprietary hosted tool). |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
