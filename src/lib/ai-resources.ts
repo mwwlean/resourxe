@@ -21,7 +21,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: "Roo Code", url: "https://roocode.com/", description: "An open-source AI coding agent for VS Code with custom modes." },
 			{ name: "Bolt.new", url: "https://bolt.new/", description: "Prompt, run, edit, and deploy full-stack web apps in the browser." },
 			{ name: "v0", url: "https://v0.app/", description: "Vercel\u2019s AI app builder for generating UI and full-stack apps." },
-			{ name: "Lovable", url: "https://lovable.dev/", description: "Build web apps by chatting with AI." }
+			{ name: "Lovable", url: "https://lovable.dev/", description: "Build web apps by chatting with AI." },
+			{ name: 'A7s Builder', url: 'https://github.com/A7s-AI/a7s-builder', description: 'An open-source agent-native AI product builder and SaaS starter on Cloudflare Workers with an MCP admin server.' }
 		]
 	},
 	{
