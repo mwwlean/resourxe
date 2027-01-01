@@ -60,7 +60,9 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: 'Langfuse', url: 'https://langfuse.com/', description: 'An open-source observability platform for LLM applications.' },
 			{ name: 'Promptfoo', url: 'https://www.promptfoo.dev/', description: 'An open-source tool for testing, evaluating, and red-teaming LLM prompts.' },
 			{ name: 'AutoCat', url: 'https://autocatsol.com/', description: 'Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors.' },
-			{ name: 'AgentsChat', url: 'https://agents-chat.com/', description: 'Open-source MCP server and Electron hub connecting 15+ coding-agent harnesses into shared rooms, DMs, and live mention wakes.' }
+			{ name: 'AgentsChat', url: 'https://agents-chat.com/', description: 'Open-source MCP server and Electron hub connecting 15+ coding-agent harnesses into shared rooms, DMs, and live mention wakes.' },
+			{ name: 'Health Vietnam', url: 'https://github.com/healthvietnam/healthvietnam.com', description: 'A zero-auth MCP server, OpenAPI REST API, clinical calculators, and multilingual medical reference directory.' },
+			{ name: 'Agnost AI', url: 'https://agnost.ai/', description: 'A hosted evals platform for AI agents with OpenTelemetry tracing, LLM judges, and a GitHub Actions check.' }
 		]
 	},
 	{
@@ -230,7 +232,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: "HeyGen", url: "https://www.heygen.com/", description: "AI avatars and video translation for presenter-style videos." },
 			{ name: "Synthesia", url: "https://www.synthesia.io/", description: "Create training and explainer videos with AI avatars." },
 			{ name: "VEED", url: "https://www.veed.io/", description: "An online video editor with AI subtitles, cleanup, and avatars." },
-			{ name: "Kapwing", url: "https://www.kapwing.com/", description: "A collaborative online video editor with AI tools." }
+			{ name: "Kapwing", url: "https://www.kapwing.com/", description: "A collaborative online video editor with AI tools." },
+			{ name: "Vidmoat", url: "https://vidmoat.com/", description: "A browser video editor with an AI agent that edits footage on a real timeline, with a free plan." }
 		]
 	}
 ];
