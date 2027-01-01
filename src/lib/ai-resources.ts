@@ -57,7 +57,8 @@ export const aiCategories: ResourceCategory[] = [
 			{ name: 'Smithery', url: 'https://smithery.ai/', description: 'A registry for discovering and installing MCP servers.' },
 			{ name: 'LangSmith', url: 'https://www.langchain.com/langsmith', description: 'Tracing, evaluation, and monitoring for LLM applications and agents.' },
 			{ name: 'Langfuse', url: 'https://langfuse.com/', description: 'An open-source observability platform for LLM applications.' },
-			{ name: 'Promptfoo', url: 'https://www.promptfoo.dev/', description: 'An open-source tool for testing, evaluating, and red-teaming LLM prompts.' }
+			{ name: 'Promptfoo', url: 'https://www.promptfoo.dev/', description: 'An open-source tool for testing, evaluating, and red-teaming LLM prompts.' },
+			{ name: 'AutoCat', url: 'https://autocatsol.com/', description: 'Free Solana token scanner and MCP server for AI agents with RugCheck scores, risk flags, and decoded Solana errors.' }
 		]
 	},
 	{
