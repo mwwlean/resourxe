@@ -222,7 +222,8 @@ export const categories: ResourceCategory[] = [
 			{ name: "Linear", url: "https://linear.app/", description: "A fast issue tracker and project planner built for software teams." },
 			{ name: "Obsidian", url: "https://obsidian.md/", description: "A private, local-first knowledge base built on Markdown files." },
 			{ name: "Raycast", url: "https://www.raycast.com/", description: "An extensible launcher for macOS with snippets, scripts, and AI." },
-			{ name: "n8n", url: "https://n8n.io/", description: "A fair-code workflow automation tool you can self-host." }
+			{ name: "n8n", url: "https://n8n.io/", description: "A fair-code workflow automation tool you can self-host." },
+			{ name: 'ReMynd', url: 'https://remyndai.com', description: 'Desktop app that gives your computer local photographic memory for you and your AI agents.' }
 		]
 	},
 	{
